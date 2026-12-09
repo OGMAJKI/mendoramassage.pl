@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mendora Massage – Masaż Relaksacyjny i Terapeutyczny</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Mendora Massage Strona Główna">
+        <svg class="logo-svg" viewBox="0 0 110 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#A67C52"/>
+              <stop offset="100%" stop-color="#5C4435"/>
+            </linearGradient>
+          </defs>
+          <path d="M42 36H58V42C63 44 66 49 66 55V86C66 90.4 62.4 94 58 94H42C37.6 94 34 90.4 34 86V55C34 49 37 44 42 42V36Z" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="40" y="30" width="20" height="6" rx="2" stroke="url(#goldGrad)" stroke-width="2.5"/>
+          <path d="M45 30V20C45 17.2 47.2 15 50 15C52.8 15 55 17.2 55 20V30" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M48 36V64L50 67L52 64V36" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="oil-drop" d="M50 72C50 72 45 78.5 45 81.5C45 84.3 47.2 86.5 50 86.5C52.8 86.5 55 84.3 55 81.5C55 78.5 50 72 50 72Z" fill="#A67C52" fill-opacity="0.25" stroke="url(#goldGrad)" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M66 62C69 52 75 43 88 38C88 51 81 59 68 60" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M68 60C74 53 80 46 88 38" stroke="url(#goldGrad)" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">MENDORA</span>
+          <span class="brand-subtitle">MASSAGE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#jak-to-dziala">Jak pracuję</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#kontakt" class="btn-nav">Umów wizytę</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Otwórz menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="badge">U mnie lub z dojazdem do Ciebie</span>
+        <h1>Głęboki relaks i ulga dla ciała w <em>Mendora Massage</em></h1>
+        <p>
+          Indywidualne sesje masażu dopasowane do Twoich potrzeb. Przyjmuję w spokojnej, 
+          domowej przestrzeni lub przyjeżdżam bezpośrednio do Ciebie z profesjonalnym stołem i naturalnymi olejkami.
+        </p>
+        <div class="hero-actions">
+          <a href="#cennik" class="btn btn-primary">Zobacz cennik</a>
+          <a href="#kontakt" class="btn btn-outline">Zapytaj o termin</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1">
+        <div class="hero-image-frame">
+          <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=85" alt="Naturalne olejki i akcesoria do masażu Mendora Massage">
+          <div class="floating-card">
+            <i data-lucide="car"></i>
+            <div>
+              <strong>Pełna elastyczność</strong>
+              <span>Wizyta stacjonarna lub mobilny dojazd</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jak-to-dziala" class="about section-padding bg-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Komfort i zaufanie</span>
+        <h2>Masaż dopasowany do Twojego rytmu dnia</h2>
+        <p>Bez pośpiechu typowego dla dużych sieciowych miejsc – pełna uwaga skupiona wyłącznie na Tobie.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i data-lucide="home"></i></div>
+          <h3>Kameralnie lub z dojazdem</h3>
+          <p>Możesz odwiedzić mnie w prywatnym, przygotowanym do relaksu miejscu albo zamówić wizytę z dojazdem do swojego domu.</p>
+        </div>
+        <div class="feature-card reveal delay-1">
+          <div class="feature-icon"><i data-lucide="droplets"></i></div>
+          <h3>Naturalne Esencje</h3>
+          <p>Korzystam wyłącznie z ciepłych olejów roślinnych, naturalnego miodu, świec sojowych oraz aromatycznych stempli ziołowych.</p>
+        </div>
+        <div class="feature-card reveal delay-2">
+          <div class="feature-icon"><i data-lucide="sparkles"></i></div>
+          <h3>Wszystko w cenie wizyty</h3>
+          <p>Przy dojeździe zapewniam profesjonalny, wygodny stół do masażu, świeże prześcieradła, ręczniki oraz kojącą muzykę.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cennik" class="pricing section-padding">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Oferta zabiegów</span>
+        <h2>Cennik Masaży</h2>
+        <p>Wybierz interesujący Cię zabieg i kliknij „Wybierz”, aby uzupełnić go w formularzu kontaktowym.</p>
+      </div>
+
+      <div class="pricing-filters reveal">
+        <button class="filter-btn active" data-filter="all">Wszystkie masaże (10)</button>
+        <button class="filter-btn" data-filter="relaks">Relaks & Rytuały</button>
+        <button class="filter-btn" data-filter="terapia">Terapia & Modelowanie</button>
+      </div>
+
+      <div class="pricing-grid" id="pricingGrid"></div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="contact section-padding bg-alt">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="section-tag">Bądźmy w kontakcie</span>
+        <h2>Umów swoją chwilę relaksu</h2>
+        <p>Zadzwoń, napisz wiadomość lub odezwij się na social mediach, aby ustalić dogodny termin oraz miejsce spotkania.</p>
+
+        <div class="contact-cards">
+          <a href="tel:+48500600700" class="contact-card">
+            <div class="contact-icon"><i data-lucide="phone"></i></div>
+            <div>
+              <span class="contact-label">Telefon / SMS / WhatsApp</span>
+              <strong class="contact-value">+48 500 600 700</strong>
+            </div>
+          </a>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i data-lucide="mail"></i></div>
+            <div class="contact-email-wrap">
+              <span class="contact-label">Adres e-mail</span>
+              <a href="mailto:kontakt@mendoramassage.pl" class="contact-value">kontakt@mendoramassage.pl</a>
+            </div>
+            <button type="button" class="copy-btn" id="copyEmailBtn" title="Skopiuj adres e-mail">
+              <i data-lucide="copy"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="socials-box">
+          <h4>Znajdziesz mnie tutaj:</h4>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>Instagram</span>
+            </a>
+
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+              <span>Facebook</span>
+            </a>
+
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+              </svg>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrapper reveal delay-1">
+        <form id="bookingForm" action="https://formspree.io/f/TWOJ_KOD_FORMSPREE" method="POST" class="booking-form">
+          <h3>Szybkie zapytanie o termin</h3>
+          <div class="form-group">
+            <label for="clientName">Imię</label>
+            <input type="text" id="clientName" name="Imie" placeholder="Np. Anna" required>
+          </div>
+          <div class="form-group">
+            <label for="clientPhone">Numer telefonu</label>
+            <input type="tel" id="clientPhone" name="Telefon" placeholder="+48 000 000 000" required>
+          </div>
+          <div class="form-group">
+            <label for="selectedMassage">Wybrany masaż</label>
+            <select id="selectedMassage" name="Wybrany_masaz" required>
+              <option value="">-- Wybierz zabieg z listy --</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="visitLocation">Miejsce wizyty</label>
+            <select id="visitLocation" name="Miejsce_wizyty">
+              <option value="U masażysty (stacjonarnie)">U mnie (stacjonarnie)</option>
+              <option value="Z dojazdem do klienta">Z dojazdem do Ciebie</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="clientNote">Preferowany dzień / dzielnica (opcjonalnie)</label>
+            <textarea id="clientNote" name="Wiadomosc" rows="2" placeholder="Np. Piątek po 16:00..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Wyślij zapytanie</button>
+          <p class="form-feedback" id="formFeedback"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <strong>MENDORA MASSAGE</strong>
+        <span>Naturalna harmonia ciała i zmysłów</span>
+      </div>
+      <p class="copyright">&copy; <span id="year"></span> Mendora Massage. Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Skopiowano adres e-mail!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
